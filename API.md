@@ -1,4 +1,4 @@
-## Introduction
+### Introduction
 SDT RESTful API is made using Flask. Data internaly store in SQLite database. Database consists of one table `devices` with 9 columns
 1. `id` - unique id assigned to each record by SQLite database. If record is deleted from database, its id won't be assigned again.
 2. `host` - server hostname.
@@ -11,3 +11,5 @@ SDT RESTful API is made using Flask. Data internaly store in SQLite database. Da
 9. `updated` - last date-time record was updated. Date-time is determined by Flask module itself.
 
 Only `id` type in database is integer, other columns type is varchar.
+
+### API GET
