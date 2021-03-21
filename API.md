@@ -13,3 +13,5 @@ SDT RESTful API is made using Flask. Data internaly store in SQLite database. Da
 Only `id` type in database is integer, other columns type is varchar.
 
 ### API GET
+
+work in progress..
