@@ -28,7 +28,7 @@
 
 <br>
 
-## JSON content
+## POST JSON content
 
 | Key | Value type | Value content | Description
 --- | --- | --- | ---
@@ -74,7 +74,7 @@
 
 <br>
 
-## JSON content
+## PUT JSON content
 
 | Key | Value type | Value content | Description
 --- | --- | --- | ---
